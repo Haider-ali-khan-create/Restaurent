@@ -1,100 +1,226 @@
 <!DOCTYPE html>
 <html>
-<head>
-     <title> Cafe </title>
-     <meta name="viewport" content="width=device-width, initial-scale=1">
-     <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-<div id="bar">
-    <div id="leftb"><p>Haicky's Cafe</p></div><div id="rightb"><nav><a href="#hero">About</a><a href="#menu">Menu</a><a href="#album">Gallery</a><a href="#hours">Hours</a></nav></div>
-</div>
-<div id="hero">
-    <div id="content">
-        <p id="p1">SPECIALTY · SLOW HEARTH BAKERY · SMALL-BATCH ROASTERY</p><p id="p2">Welcome to Haicky's Cafe</p><button id="btn1">Reserve a Table</button>
-    </div>
-</div>
-<div id="menu">
-    <div class="boxp">
-        <p class="mp1">CURATED DAILY OFFERINGS · HANDCRAFTED ON-SITE</p><p class="mp2">The Three Starter Of Our Morning</p>
-    </div>
-    <div class="slid">
-        <div class="s1"><div class="imgbox"><img src="coffee.jpg" loading="lazy"></div><div class="spara"><p class="res">MORNING FRESHNESS</p><p class="name">Cappuccino</p><hr><div class="pr"><p>₹50</p><button>Order Ahead</button></div></div></div>		<div class="s1"><div class="imgbox"><img src="Sandwich.jpg" loading="lazy"></div><div class="spara"><p class="res">HEAVY FOR ENERGY</p><p class="name">Grilled Sandwich</p><hr><div class="pr"><p>₹20</p><button>Order Ahead</button></div></div></div>		<div class="s1"><div class="imgbox"><img src="Omelet.jpg" loading="lazy"></div><div class="spara"><p class="res">HEALTHY PROTEIN</p><p class="name">Egg Omlette</p><hr><div class="pr"><p>₹40</p><button>Order Ahead</button></div></div></div>
-    </div>
-</div>
+    <head>
+        <title> Cafe </title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-<div id="album">
-    <div class="boxp">
-        <p class="mp1">The Atelier Space · Architecture & Craft</p><p class="mp2">Where Architecture Meets Slow Coffee</p>
-    </div>
-    <div class="slid">
-        <div class="s1">
-            <div class="imgbox"><img src="lib.jpg" loading="lazy"></div>
-            <div class="spara1"><p class="res">Interior Architecture · Zone A</p><p class="name">The Reading Library</p>
+    <body>
+
+        <div id="bar">
+            <div id="leftb">
+                <p>Haicky's Cafe</p>
+            </div>
+            <div id="rightb">
+                <nav><a href="#hero">About</a><a href="#menu">Menu</a><a href="#album">Gallery</a><a href="#hours">Hours</a>
+                </nav>
             </div>
         </div>
-        <div class="s1"><div class="imgbox"><img src="roast.jpg" loading="lazy"></div>
-            <div class="spara1"><p class="res">In-House Roastery · Zone B</p><p class="name"> Iron Roasting</p>
+        <div id="hero">
+            <div id="content">
+                <p id="p1">SPECIALTY · SLOW HEARTH BAKERY · SMALL-BATCH ROASTERY</p>
+                <p id="p2">Welcome to Haicky's Cafe</p><button id="btn1">Reserve a Table</button>
             </div>
         </div>
-    </div>
-</div>
+        <div id="menu">
+            <div id="dimbg">
+                <div id="menudiv">
+                    <div id="mcont">
+                        <div class="boxp">
+                            <div class="mp1">FROM OUR KITCHEN · STRAIGHT TO YOU</div>
+                            <div class="mp2">Order Now</div>
+                        </div>
+                        <div class="morder">
+                            
+                            <div class="order">
+                                <div class="ocol">
+                                    <p>Cappucino</p>
+                                    <p class="ppm">₹50</p>
+                                </div>
+                                <div class="counter">
+                                    <div class="minus">-</div>
+                                    <p>0</p>
+                                    <div class="add">+</div>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="order">
+                                <div class="ocol">
+                                    <p>Grilled Sandwich</p>
+                                    <p class="ppm">₹20</p>
+                                </div>
+                                <div class="counter">
+                                    <div class="minus">-</div>
+                                    <p>0</p>
+                                    <div class="add">+</div>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="order">
+                                <div class="ocol">
+                                    <p>Egg Omlette</p>
+                                    <p class="ppm">₹40</p>
+                                </div>
+                                <div class="counter">
+                                    <div class="minus">-</div>
+                                    <p>0</p>
+                                    <div class="add">+</div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <hr>
+                        <div class="final">
+                            <div>
+                                Total: ₹ <p id="total">99</p>
+                            </div>
+                            <button id="checkout">Checkout</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="boxp">
+                <p class="mp1">CURATED DAILY OFFERINGS · HANDCRAFTED ON-SITE</p>
+                <p class="mp2">The Three Starter Of Our Morning</p>
+            </div>
+            <div class="slid">
+                <div class="s1">
+                    <div class="imgbox"><img src="coffee.jpg" loading="lazy"></div>
+                    <div class="spara">
+                        <p class="res">MORNING FRESHNESS</p>
+                        <p class="name">Cappuccino</p>
+                        <hr>
+                        <div class="pr">
+                            <p>₹50</p><button>Order Ahead</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="s1">
+                    <div class="imgbox"><img src="Sandwich.jpg" loading="lazy"></div>
+                    <div class="spara">
+                        <p class="res">HEAVY FOR ENERGY</p>
+                        <p class="name">Grilled Sandwich</p>
+                        <hr>
+                        <div class="pr">
+                            <p>₹20</p><button>Order Ahead</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="s1">
+                    <div class="imgbox"><img src="Omelet.jpg" loading="lazy"></div>
+                    <div class="spara">
+                        <p class="res">HEALTHY PROTEIN</p>
+                        <p class="name">Egg Omlette</p>
+                        <hr>
+                        <div class="pr">
+                            <p>₹40</p><button>Order Ahead</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menubut">
+                <button > Open Menu</button>
+            </div>
+            
+        </div>
 
-<div id="hours">
-    <div class="boxp">
-        <p class="mp1">Plan Your Visit · Historic Quarter</p>
-        <p class="mp2">Hours & Schedule</p>
-    </div>
-    <div class="slid">
-        <div id="inb">
-            <p>Operating Hours</p>
-            <hr>
-            <div id="inw">
-                <div class="week"><p >Monday - Friday</p><p>7:00 AM - 8:00 PM</p></div>
-                <hr>
-                <div class="week"><p >Saturday</p><p>7:00 AM - 9:00 PM</p></div>
-                <hr>
-                <div class="week"><p >Sunday</p><p>8:00 AM - 9:00 PM</p></div>
-                <hr>
-                <div class="week"><p >Festivals</p><p>9:00 AM - 10:00 PM</p></div>
+        <div id="album">
+            <div class="boxp">
+                <p class="mp1">The Atelier Space · Architecture & Craft</p>
+                <p class="mp2">Where Architecture Meets Slow Coffee</p>
+            </div>
+            <div class="slid">
+                <div class="s1">
+                    <div class="imgbox"><img src="lib.jpg" loading="lazy"></div>
+                    <div class="spara1">
+                        <p class="res">Interior Architecture · Zone A</p>
+                        <p class="name">The Reading Library</p>
+                    </div>
+                </div>
+                <div class="s1">
+                    <div class="imgbox"><img src="roast.jpg" loading="lazy"></div>
+                    <div class="spara1">
+                        <p class="res">In-House Roastery · Zone B</p>
+                        <p class="name"> Iron Roasting</p>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</div>
-<div id="end">
-    <div class="eb">
-    <div id="ebox">
-        <div class="eb1">
-            <p>Haicky's Cafe</p>
-            <ul>
-                <li><b>142 St. Clair Avenue</b></li>
-                <li>Heritage District, Cityville, CV4 2NW</li>
-            </ul>
+
+        <div id="hours">
+            <div class="boxp">
+                <p class="mp1">Plan Your Visit · Historic Quarter</p>
+                <p class="mp2">Hours & Schedule</p>
+            </div>
+            <div class="slid">
+                <div id="inb">
+                    <p>Operating Hours</p>
+                    <hr>
+                    <div id="inw">
+                        <div class="week">
+                            <p>Monday - Friday</p>
+                            <p>7:00 AM - 8:00 PM</p>
+                        </div>
+                        <hr>
+                        <div class="week">
+                            <p>Saturday</p>
+                            <p>7:00 AM - 9:00 PM</p>
+                        </div>
+                        <hr>
+                        <div class="week">
+                            <p>Sunday</p>
+                            <p>8:00 AM - 9:00 PM</p>
+                        </div>
+                        <hr>
+                        <div class="week">
+                            <p>Festivals</p>
+                            <p>9:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="eb2">
-            <p>Contact Information</p>
-            <ul>
-                <li>Email: info@haickyscafe.com</li>
-                <li>Phone: +1 234 567 890</li>
-            </ul>
+        <div id="end">
+            <div class="eb">
+                <div id="ebox">
+                    <div class="eb1">
+                        <p>Haicky's Cafe</p>
+                        <ul>
+                            <li><b>142 St. Clair Avenue</b></li>
+                            <li>Heritage District, Cityville, CV4 2NW</li>
+                        </ul>
+                    </div>
+                    <div class="eb2">
+                        <p>Contact Information</p>
+                        <ul>
+                            <li>Email: info@haickyscafe.com</li>
+                            <li>Phone: +1 234 567 890</li>
+                        </ul>
+                    </div>
+                    <div class="eb3">
+                        <p>Follow Us</p>
+                        <ul>
+                            <li><a href="https://www.linkedin.com/in/haider-ali-1b5a5840a/" target="_blank"
+                                    rel="noopener noreferrer">LinkedIn</a></li>
+                            <li><a href="https://www.instagram.com/haicky_gamerz2/" target="_blank"
+                                    rel="noopener noreferrer">Instagram</a></li>
+                            <li><a href="https://github.com/Haider-ali-khan-create" target="_blank"
+                                    rel="noopener noreferrer">GitHub</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <hr>
+                <div class="ee">
+                    <p>© 2024 Haicky's Cafe. All rights reserved.</p>
+                </div>
+            </div>
+
         </div>
-        <div class="eb3">
-            <p>Follow Us</p>
-            <ul>
-                <li><a href="https://www.linkedin.com/in/haider-ali-1b5a5840a/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                <li><a href="https://www.instagram.com/haicky_gamerz2/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                <li><a href="https://github.com/Haider-ali-khan-create" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-            </ul>
-        </div>
-        
-    </div>
-    <hr>
-    <div class="ee">
-            <p>© 2024 Haicky's Cafe. All rights reserved.</p>
-        </div>
-    </div>
-    
-</div>
-</body>
+        <script src="new.js"></script>
+    </body>
+
 </html>

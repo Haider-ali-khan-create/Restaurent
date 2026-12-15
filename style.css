@@ -114,7 +114,7 @@ animation: fadeUp 0.9s ease 0.4s both;
 #btn1{
 margin-top:50px;
 width:200px;
-height:46px;
+height:50px;
 border-radius: 10px;
 background-color: #f3e5ba;
 color: #3a2d24;
@@ -138,6 +138,7 @@ height: auto;
 background-color: #fbf8f2;
 padding-top:100px;
 padding-bottom: 100px;
+position: relative;
 }
 
 .boxp{
@@ -256,6 +257,164 @@ border-radius: 6px;
 border:none;
 background-color: #2a1d15;
 color:#fbf8f2;
+}
+
+.menubut{
+  width: 100%;
+  display:flex;
+  justify-content: center;
+  margin-top: 64px;
+}
+
+.menubut button{
+  height: 45px;
+  width: 180px;
+  border-radius: 6px;
+  border: none;
+  background-color: #2a1d15;
+  color: #fbf8f2;
+  font-size: 18px;
+font-family: "Aldrich", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  border-radius: 10px;
+}
+
+#dimbg{
+  position:absolute;
+  height: 100%;
+  width: 100%;
+  z-index: 101;
+  top:0;
+  background-color: rgba(0,0,0,0.5);
+  backdrop-filter: blur(6px);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+#menudiv{
+  width: 60%;
+  height:50%;
+  background-color: #261a13;
+  border-radius: 20px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  color: #fbf8f2;
+  border: 1px solid rgba(212, 163, 89, 0.25);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 24px 60px rgba(0, 0, 0, 0.55)
+}
+
+#mcont{
+  height: 80%;
+  width: 90%;
+}
+
+#mcont>.boxp{
+  margin-left: 0;
+  margin-bottom: 20px;
+}
+
+.morder{
+  display: flex;
+  flex-direction: column;
+}
+
+.morder hr{
+  background-color: rgba(245, 240, 232, 0.14);
+}
+
+.order{
+  width: 100%;
+  display: flex;
+  margin: 10px 0 10px 0;
+}
+
+.ocol{
+  height: auto;
+  width: 100%;
+
+}
+.ocol p{
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  margin: 2px 0 2px 0;
+}
+
+.order .ppm{
+  font-size: 14px;
+  opacity:0.7;
+  color:#D4A359;
+}
+
+.counter{
+  display:flex;
+  gap:15px;
+  align-items: center;
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+}
+
+.add, .minus{
+  border: 1px solid rgba(245, 240, 232, 0.35);
+  border-radius: 50%;
+  background: transparent;
+  color: #F5F0E8;
+  transition: all 0.2s ease;
+  width:34px;
+  height: 34px;
+  text-align: center;
+  background-color: rgba(0,0,0,0.15);
+}
+
+.add:hover, .minus:hover{
+  border-color: #D4A359;
+  background: rgba(212, 163, 89, 0.15);
+  transform: scale(1.05);
+}
+
+.final{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.final>div{
+  display:flex;
+  align-items: center;
+}
+
+.final button{
+  font-family: "Noto Sans Indic Siyaq Numbers", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  height: 40px;
+  width: 140px;
+  border-radius: 6px;
+  border: 2px solid rgba(239, 239, 239, 0.059);
+  background-color: #2a1d15;
+  color: rgba(239, 239, 239, 0.3);
+  font-size: 18px;
+  transition: all 0.1s ease;
+}
+
+.final button:focus{
+  color:#2a1d15;
+  background-color: #D4A359;
+  box-shadow: 
+    0 0 24px rgba(212, 163, 89, 0.35),       /* Warm gold outer glow */
+    0 10px 25px -5px rgba(0, 0, 0, 0.5),     /* Depth drop shadow */
+    inset 0 1px 0 rgba(255, 255, 255, 0.35); /* Crisp top highlight */
 }
 
 #album{
@@ -442,17 +601,17 @@ li, .ee p,a{
 .name{ transition: color 0.4s ease; }
 .s1:hover .name{ color: #c8a27a; }
 
-.pr button{
+.pr button, .menubut button{
   cursor: pointer;
   transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
-.pr button:hover{
+.pr button:hover, .menubut button:hover{
   background-color: #c8a27a;
   color: #2a1d15;
   transform: translateY(-2px);
   box-shadow: 0 6px 14px rgba(42, 29, 21, 0.25);
 }
-.pr button:active{ transform: translateY(0); }
+.pr button:active, .menubut button:active{ transform: translateY(0); }
 
 
 #hours > .slid{ transition: box-shadow 0.4s ease; }
@@ -523,7 +682,7 @@ a:hover{ color: #c8a27a; }
   }
   #p1{ font-size: 12px; line-height: 1.7; }
   #p2{ margin-top: 20px; }
-  #btn1{ margin-top: 36px; }
+  #btn1, .menubut button{ margin-top: 36px; }
 
   #menu{ padding-top: 70px; padding-bottom: 70px; }
   #album{ padding: 70px 0; }
@@ -550,4 +709,5 @@ a:hover{ color: #c8a27a; }
   .eb{ width: 88%; }
   .eb > hr{ margin: 35px 0 25px 0; }
 }
+
 
