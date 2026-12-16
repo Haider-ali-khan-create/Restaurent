@@ -295,7 +295,7 @@ font-family: "Aldrich", sans-serif;
 
 #menudiv{
   width: 60%;
-  height:50%;
+  height:auto;
   background-color: #261a13;
   border-radius: 20px;
   display:flex;
@@ -307,6 +307,7 @@ font-family: "Aldrich", sans-serif;
 }
 
 #mcont{
+  padding: 6% 0 6% 0;
   height: 80%;
   width: 90%;
 }
@@ -334,8 +335,11 @@ font-family: "Aldrich", sans-serif;
 .ocol{
   height: auto;
   width: 100%;
-
+  transition: all 0.2s ease;
 }
+
+
+
 .ocol p{
   font-family: "Cinzel Decorative", serif;
   font-weight: 400;
@@ -347,6 +351,17 @@ font-family: "Aldrich", sans-serif;
 .order .ppm{
   font-size: 14px;
   opacity:0.7;
+  color:#D4A359;
+}
+
+.order .ocol:first-child:hover{
+  text-shadow: 
+    0 0 8px rgba(255, 248, 235, 0.6),
+    0 0 18px rgba(212, 175, 122, 0.4);
+}
+
+.ocol:first-child:hover .ppm{
+  opacity:1;
   color:#D4A359;
 }
 
@@ -370,6 +385,8 @@ font-family: "Aldrich", sans-serif;
   height: 34px;
   text-align: center;
   background-color: rgba(0,0,0,0.15);
+  cursor: pointer;
+  user-select: none;
 }
 
 .add:hover, .minus:hover{
@@ -711,3 +728,8 @@ a:hover{ color: #c8a27a; }
 }
 
 
+#dimbg{
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
