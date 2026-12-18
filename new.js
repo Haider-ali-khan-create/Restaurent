@@ -97,4 +97,8 @@ checkout.addEventListener("pointerup",(e)=>{
     };
 });
 
+const RESERVE_URL = "reserve.html";
 
+document.querySelector("#btn1").addEventListener("click", () => {
+    window.open(RESERVE_URL, "_blank", "noopener,noreferrer");
+});

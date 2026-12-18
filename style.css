@@ -870,3 +870,49 @@ a:hover{ color: #c8a27a; }
   .eb{ width: 88%; }
   .eb > hr{ margin: 35px 0 25px 0; }
 }
+
+
+
+
+@media (max-width: 1024px){
+  #menudiv{ width: 80%; }
+}
+
+@media (max-width: 768px){
+  #menudiv{ width: 92%; }
+  #mcont{ width: 86%; padding: 8% 0; }
+  #mcont > .boxp{ margin-right: 0; }
+
+  .ocol p{ font-size: 16px; }
+  .counter{ font-size: 22px; flex-shrink: 0; }
+  .counter p{ width: 40px; }
+  .final{ font-size: 18px; gap: 12px; }
+
+  .thanku{ font-size: 16px; }
+  .thank{ width: 88%; text-align: center; }
+}
+
+@media (max-height: 700px){
+  #dimbg{
+    overflow-y: auto;
+    align-items: safe center;
+    padding: 16px 0;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 480px){
+
+
+  #menudiv{ width: 94%; }
+  #mcont{ width: 88%; }
+  .ocol p{ font-size: 14px; }
+  .ocol .ppm{ font-size: 13px; }
+  .counter{ font-size: 18px; }
+  .counter p{ width: 32px; }
+  .add, .minus{ width: 30px; height: 30px; }
+  .final{ font-size: 16px; }
+  #checkout{ width: 110px; font-size: 16px; }
+  .thanku{ font-size: 14px; }
+
+}
