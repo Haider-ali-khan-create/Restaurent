@@ -281,7 +281,8 @@ font-family: "Aldrich", sans-serif;
 }
 
 #dimbg{
-  position:absolute;
+  position:fixed;
+  inset:0;
   height: 100%;
   width: 100%;
   z-index: 101;
@@ -291,9 +292,103 @@ font-family: "Aldrich", sans-serif;
   display:flex;
   justify-content:center;
   align-items:center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.thanku{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 105;
+  width: 100%;
+  height: 100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(.6);
+  pointer-events: none;
+  transition: opacity .25s ease,
+              transform .45s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.thanku.show{
+  opacity: 1;
+  pointer-events: all;
+  transform: scale(1);
+}
+
+.thanku p{
+  margin-top: 20px;
+  animation: thankkk 0.5s ease 1s both;
+}
+
+.thank{
+  width: 80%;
+  height: 80%;
+  background-color: white;
+  border-radius: 20px;
+  flex-direction: column;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:black;
+}
+
+.tick{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 5px solid;
+  border-color: transparent;
+  border-top-color: green;
+  background-color: rgb(0, 201, 0);
+  animation: spin 0.5s linear 2 both;
+}
+
+#tick1, #tick2{
+  position: absolute;
+  top:60%;
+  left:20%;
+  width: 25px;
+  height: 8px;
+  background-color: white;
+  border-radius: 4px;
+  transform: rotate(45deg);
+  animation: op 0.5s ease 1s both;
+}
+
+#tick2{
+  top: 50%;
+  width: 50px;
+  left: 30%;
+  transform: rotate(-45deg);
+}
+
+@keyframes op{
+  from{ opacity:0; }
+  to{ opacity:1; }
+}
+
+@keyframes spin{
+  to{ transform: rotate(360deg); 
+  border-top-color: rgb(0, 201, 0); }
+}
+
+@keyframes thankkk{
+  from{ opacity:0; translate:0 30px; }
+  to{ opacity:1; translate:0 0; }
 }
 
 #menudiv{
+  position: relative;
   width: 60%;
   height:auto;
   background-color: #261a13;
@@ -305,6 +400,43 @@ font-family: "Aldrich", sans-serif;
   border: 1px solid rgba(212, 163, 89, 0.25);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 24px 60px rgba(0, 0, 0, 0.55)
 }
+
+.spanka{
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  width:40px;
+  height:40px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+
+#span1, #span2{
+  position: absolute;
+  background-color:  #c8a27a;
+  width:30px;
+  height:6px;
+  border: 1px solid rgba(0,0,0,0.2);
+  border-radius:6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#span1{
+  transform: rotate(45deg);
+}
+
+#span2{
+  transform: rotate(-45deg);
+}
+
+.spanka:hover{
+  transform: rotate(180deg);
+}
+
 
 #mcont{
   padding: 6% 0 6% 0;
@@ -367,7 +499,6 @@ font-family: "Aldrich", sans-serif;
 
 .counter{
   display:flex;
-  gap:15px;
   align-items: center;
   font-family: "Cinzel Decorative", serif;
   font-weight: 400;
@@ -375,12 +506,17 @@ font-family: "Aldrich", sans-serif;
   font-size: 25px;
 }
 
+.counter p{
+  width: 60px;
+  text-align: center;
+}
+
 .add, .minus{
   border: 1px solid rgba(245, 240, 232, 0.35);
   border-radius: 50%;
   background: transparent;
   color: #F5F0E8;
-  transition: all 0.2s ease;
+  transition: all 0.1s ease;
   width:34px;
   height: 34px;
   text-align: center;
@@ -389,7 +525,11 @@ font-family: "Aldrich", sans-serif;
   user-select: none;
 }
 
-.add:hover, .minus:hover{
+.add{
+    align-content: center;
+}
+
+.bada{
   border-color: #D4A359;
   background: rgba(212, 163, 89, 0.15);
   transform: scale(1.05);
@@ -411,7 +551,7 @@ font-family: "Aldrich", sans-serif;
   align-items: center;
 }
 
-.final button{
+#checkout{
   font-family: "Noto Sans Indic Siyaq Numbers", sans-serif;
   font-weight: 400;
   font-style: normal;
@@ -419,13 +559,17 @@ font-family: "Aldrich", sans-serif;
   width: 140px;
   border-radius: 6px;
   border: 2px solid rgba(239, 239, 239, 0.059);
-  background-color: #2a1d15;
-  color: rgba(239, 239, 239, 0.3);
+  cursor: pointer;
   font-size: 18px;
   transition: all 0.1s ease;
 }
 
-.final button:focus{
+.off{
+  background-color: #2a1d15;
+  color: rgba(239, 239, 239, 0.3);
+}
+
+.glowy{
   color:#2a1d15;
   background-color: #D4A359;
   box-shadow: 
@@ -725,11 +869,4 @@ a:hover{ color: #c8a27a; }
   #ebox{ flex-direction: column; gap: 28px; }
   .eb{ width: 88%; }
   .eb > hr{ margin: 35px 0 25px 0; }
-}
-
-
-#dimbg{
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s ease;
 }
